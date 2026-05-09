@@ -1,0 +1,15 @@
+body{
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/dafe03b6-ec4a-4675-bced-9d7147361796/dd2pv6a-f58bd94c-ed9b-4691-ae5f-7ebdd3bad15f.png/v1/fill/w_900,h_467,q_80,strp/ninjago__masters_of_spinjitzu__skybound_wallpaper_by_rahsaan4life_dd2pv6a-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDY3IiwicGF0aCI6Ii9mL2RhZmUwM2I2LWVjNGEtNDY3NS1iY2VkLTlkNzE0NzM2MTc5Ni9kZDJwdjZhLWY1OGJkOTRjLWVkOWItNDY5MS1hZTVmLTdlYmRkM2JhZDE1Zi5wbmciLCJ3aWR0aCI6Ijw9OTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.g1RerOPyzyrROw8z07UMoNp6Q1gm01bh2z9Yzi1n44c");
+    color: rgb(243, 124, 243);
+}
+form{
+    background-color: rgba(255,255,255, 0.1);
+    font-size: 20px;
+    font-weight: bold;
+}
+.black{
+    background-color: rgba(0,0,0, 0.5);
+}
+div{
+    margin-left: 50px;
+}
